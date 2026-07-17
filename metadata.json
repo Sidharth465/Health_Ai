@@ -1,0 +1,6 @@
+{
+  "name": "Tap Health AI",
+  "description": "AI-powered multilingual health assistant, symptom checker, and medical lab report analyzer for instant, secure health insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
